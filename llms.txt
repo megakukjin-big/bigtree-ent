@@ -112,6 +112,16 @@
 - [인공와우, 누가 받고 얼마나 들을 수 있나요?](https://bigtreeent.kr/column/cochlear-implant.html): 인공와우의 원리, 보청기로 부족할 때, 어린이와 어른의 대상, 수술 뒤 재활과 기대할 수 있는 것
 - [한쪽 귀만 안 들리고 울린다면: 청신경 종양 확인](https://bigtreeent.kr/column/vestibular-schwannoma.html): 좌우 청력 차이가 중요한 이유, 청신경 종양의 증상, MRI가 필요한 경우, 지켜보기·방사선·수술
 - [씹는 소리, 숨소리가 견딜 수 없다면: 소리혐오증](https://bigtreeent.kr/column/misophonia.html): 청각과민과 다른 소리혐오증의 특징, 흔한 유발 소리, 인지행동치료와 소리 관리
+- [갑자기 한쪽 얼굴이 마비됐다면: 벨마비, 72시간이 중요합니다](https://bigtreeent.kr/column/bells-palsy.html): 벨마비와 뇌졸중의 구분, 발병 72시간 안 스테로이드 치료, 눈 보호, 회복 경과와 람세이헌트 증후군
+- [비행기만 타면 귀가 아프다면: 항공성 중이염 예방법](https://bigtreeent.kr/column/airplane-ear.html): 착륙할 때 귀가 아픈 이유, 침 삼키기·발살바·아이 수유 요령, 감기일 때 비행, 내린 뒤에도 먹먹하면
+- [이관이 계속 막혀 있다면: 이관 풍선 확장술](https://bigtreeent.kr/column/eustachian-balloon.html): 이관 폐쇄와 개방의 차이, 약으로 좋아지지 않을 때 고려하는 풍선 확장술의 원리, 대상, 연구 결과
+- [귀에 물이나 벌레가 들어갔다면: 해도 되는 것과 하면 안 되는 것](https://bigtreeent.kr/column/water-insect-in-ear.html): 물이 빠지지 않을 때, 벌레가 들어갔을 때, 아이가 구슬·건전지를 넣었을 때의 대처와 응급 신호
+- [귀에서 피가 난다면: 흔한 원인과 바로 진료가 필요한 경우](https://bigtreeent.kr/column/ear-bleeding.html): 면봉 상처, 외이도염, 중이염과 고막 천공, 기압 손상, 머리 외상까지 원인별 단서와 대처
+- [고막에 구멍이 났다면: 저절로 아물까요?](https://bigtreeent.kr/column/eardrum-perforation.html): 뺨 맞음·면봉·폭발음·중이염으로 생기는 고막 천공, 저절로 아무는 경우, 물 조심, 수술이 필요한 경우
+- [냄새나는 귀 분비물이 반복된다면: 진주종성 중이염](https://bigtreeent.kr/column/cholesteatoma.html): 진주종이 생기는 원리와 신호, 뼈를 녹이는 이유, 수술이 필요한 이유와 수술 뒤 정기 검사
+- [한쪽 귀가 거의 안 들린다면: 편측성 난청의 불편과 도움 방법](https://bigtreeent.kr/column/single-sided-deafness.html): 한쪽 귀로 사는 어려움(방향, 소음 속 대화), 자리 배치 요령, 크로스 보청기·골전도 기기·인공와우
+- [이어폰, 얼마나 크게 얼마나 오래 들어도 될까요?](https://bigtreeent.kr/column/earphone-hearing-loss.html): 10억 명이 위험하다는 세계보건기구 경고, 소리 크기와 노출 시간의 관계, 60/60 원칙, 노이즈캔슬링 활용
+- [녹음한 내 목소리는 왜 이상하게 들릴까요?](https://bigtreeent.kr/column/recorded-voice.html): 뼈를 통해 듣는 내 목소리, 녹음에서 사라지는 저음, 내 목소리가 울려 들리는 병적인 경우
 
 ### 코골이 · 수면 (진료 안내: https://bigtreeent.kr/sleep/)
 - [누워도 한 시간 넘게 잠이 안 온다면](https://bigtreeent.kr/column/insomnia-cbti.html): 수면제와 다른 접근, 불면증 인지행동치료(CBT-I)와 디지털 치료
