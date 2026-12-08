@@ -135,6 +135,17 @@
 - [백색소음·ASMR, 잠에 도움이 될까요?](https://bigtreeent.kr/column/sleep-sounds-white-noise.html): 수면용 소리에 대한 연구 결과, 도움이 될 수 있는 사람, 귀를 지키는 볼륨과 이어폰 사용법
 - [아이와 청소년은 몇 시간 자야 할까요?](https://bigtreeent.kr/column/child-sleep-hours.html): 나이별 권장 수면 시간, 잠과 성장·학습, 청소년의 늦어지는 수면 리듬, 아이 잠 습관 만들기
 - [잠이 부족하면 몸에 생기는 일](https://bigtreeent.kr/column/sleep-deprivation-health.html): 성인 권장 수면 시간, 수면 부족과 혈압·당뇨·체중·면역·치매·사고의 관계, 너무 오래 자는 것의 의미
+- [자면서 입을 벌리고 잔다면: 구강호흡의 원인과 영향](https://bigtreeent.kr/column/mouth-breathing-sleep.html): 입을 벌리고 자는 이유(코막힘, 비염, 아데노이드), 입 마름·코골이·치아와의 관계, 원인별 치료
+- [비염 때문에 잠을 설친다면: 코막힘과 코골이·수면무호흡](https://bigtreeent.kr/column/rhinitis-sleep.html): 코막힘이 잠을 방해하는 원리, 알레르기 비염 치료로 잠이 좋아지는 근거, 코 수술과 양압기
+- [밤에 자주 깨서 화장실에 간다면: 야간뇨와 수면무호흡](https://bigtreeent.kr/column/nocturia-sleep-apnea.html): 수면무호흡이 밤 소변을 늘리는 원리, 양압기 치료 뒤 야간뇨가 줄어든 연구, 야간뇨의 다른 원인과 배뇨 일지
+- [자다가 기침이 난다면: 후비루, 역류, 천식](https://bigtreeent.kr/column/night-cough.html): 누우면 심해지는 기침의 흔한 원인 세 가지와 구분하는 단서, 약 때문에 생기는 기침, 진료가 필요한 신호
+- [코골이·수면무호흡 수술, 효과와 한계](https://bigtreeent.kr/column/snoring-surgery.html): 수술의 종류와 성공률, 수술이 잘 맞는 사람, 코 수술의 역할, 수술 전 확인할 것
+- [졸음운전과 수면무호흡: 운전 중 졸린다면](https://bigtreeent.kr/column/drowsy-driving-sleep-apnea.html): 수면무호흡 환자의 교통사고 위험, 양압기 치료 뒤 사고 감소, 졸음운전 경고 신호와 대처
+- [밤에 식은땀이 난다면: 흔한 원인과 확인할 신호](https://bigtreeent.kr/column/night-sweats.html): 수면무호흡, 폐경, 약, 저혈당, 갑상선, 감염 등 원인별 단서와 바로 진료가 필요한 경우
+- [늦게 자고 늦게 일어나는 리듬, 고칠 수 있을까: 수면위상 지연](https://bigtreeent.kr/column/delayed-sleep-phase.html): 게으름이 아닌 몸속 시계의 문제, 불면증과의 차이, 아침 빛과 시간 맞춘 멜라토닌, 리듬 당기기
+- [스마트워치 수면 측정, 믿어도 될까요?](https://bigtreeent.kr/column/sleep-tracker-accuracy.html): 수면다원검사와 비교한 정확도, 잘 맞는 것과 안 맞는 것, 수면무호흡 알림 기능의 의미, 점수 강박 주의
+- [자다가 일어나 걸어 다닌다면: 몽유병](https://bigtreeent.kr/column/sleepwalking.html): 어린이와 어른 몽유병의 차이, 유발 요인(수면 부족, 열, 수면무호흡, 일부 수면제), 깨우는 법과 안전 수칙
+- [자면서 이를 간다면: 수면 이갈이와 수면무호흡](https://bigtreeent.kr/column/bruxism.html): 이갈이가 생기는 이유, 스트레스·술·담배·약과의 관계, 수면무호흡과 함께 확인해야 하는 경우, 치과 장치
 
 ### 코 · 목 (진료 안내: https://bigtreeent.kr/nose-throat/)
 - [알레르기 비염, 아이 공부에도 영향을 줄까요?](https://bigtreeent.kr/column/rhinitis-school.html): MASK-air 국제 연구로 본 비염과 학업, 아이 비염 신호와 면역치료
