@@ -9,7 +9,10 @@
     "which-department-dizziness",
     "vng-test",
     "dizziness-stroke",
-    "dizziness-brain-tumor"
+    "dizziness-brain-tumor",
+    "dizziness-first-aid",
+    "dizziness-tests",
+    "cerebellar-dizziness"
    ]
   ],
   [
@@ -32,7 +35,9 @@
     "meniere-disease",
     "meniere-surgery",
     "vestibular-paroxysmia",
-    "superior-canal-dehiscence"
+    "superior-canal-dehiscence",
+    "labyrinthitis-vertigo-hearing",
+    "bilateral-vestibulopathy"
    ]
   ],
   [
@@ -58,7 +63,8 @@
     "parkinson-dizziness",
     "child-teen-dizziness",
     "women-dizziness",
-    "dizziness-falls-elderly"
+    "dizziness-falls-elderly",
+    "drug-induced-dizziness"
    ]
   ],
   [
