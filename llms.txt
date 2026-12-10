@@ -66,6 +66,18 @@
 - [어르신의 어지럼, 넘어지기 전에 확인하세요](https://bigtreeent.kr/column/dizziness-falls-elderly.html): 평형 기능 저하와 낙상 위험, 어르신 어지럼의 흔한 원인과 넘어짐을 줄이는 방법
 - [어지럼이 뇌졸중 신호일 때: 응급실로 가야 하는 경우](https://bigtreeent.kr/column/dizziness-stroke.html): 어지럼 중 뇌졸중이 숨어 있는 비율, 귀 어지럼과 뇌 어지럼을 가르는 신호, BE-FAST와 HINTS 검사
 - [교통사고나 머리를 부딪힌 뒤 어지럽다면](https://bigtreeent.kr/column/post-traumatic-dizziness.html): 외상 뒤 생기는 이석증의 특징, 목 손상과 어지럼, 외림프 누공, 오래가는 어지럼의 관리
+- ["어지러워요"의 네 가지 뜻: 빙빙 도는 것, 핑 도는 것, 휘청이는 것, 멍한 것](https://bigtreeent.kr/column/dizziness-types.html): 어지럼의 종류와 각각의 흔한 원인, 원인을 찾는 데 종류보다 중요한 시간과 유발 상황, 진료 전 정리할 것
+- [몇 초씩 어지럼이 하루에도 수십 번 반복된다면: 전정발작증](https://bigtreeent.kr/column/vestibular-paroxysmia.html): 신경과 혈관이 맞닿아 생기는 짧은 어지럼, 바라니학회 진단 기준, 이석증과의 차이, 약물 반응
+- [큰 소리를 듣거나 힘을 주면 어지럽다면: 상반고리관 피열](https://bigtreeent.kr/column/superior-canal-dehiscence.html): 뼈가 얇아져 생기는 세 번째 창, 내 목소리·눈 움직이는 소리가 들리는 증상, CT와 전정유발근전위 검사, 치료
+- [귀도 뇌도 아닌 어지럼: 심장, 혈압, 빈혈, 혈당 확인하기](https://bigtreeent.kr/column/dizziness-heart-blood.html): 쓰러질 듯한 어지럼의 원인(부정맥, 판막 질환, 빈혈, 저혈당, 탈수, 약), 바로 진료가 필요한 신호, 확인 검사
+- [아이나 청소년이 어지럽다고 한다면](https://bigtreeent.kr/column/child-teen-dizziness.html): 어린이 어지럼의 흔한 원인(소아 전정편두통, 소아 양성 발작성 현훈, 중이염, 기립성 어지럼), 꾀병으로 넘기면 안 되는 이유, 진료가 필요한 신호
+- [여성이 더 어지러운 이유: 생리, 임신, 폐경과 어지럼](https://bigtreeent.kr/column/women-dizziness.html): 여성에게 더 흔한 어지럼 질환, 생리 주기와 전정편두통, 임신 중 어지럼, 폐경 이후 이석증과 뼈 건강
+- [어지러울 때 어느 과로 가야 할까요?](https://bigtreeent.kr/column/which-department-dizziness.html): 응급실, 이비인후과, 신경과, 내과·심장내과를 고르는 기준, 어지럼 양상별 첫 진료과, 진료 전 기록할 것
+- [메니에르병, 약으로 조절되지 않을 때: 고막 내 주사와 수술](https://bigtreeent.kr/column/meniere-surgery.html): 미국이비인후과학회 진료지침의 단계별 치료, 고막 내 스테로이드와 평형 기능 조절 주사, 내림프낭 수술, 전정신경 절단술과 미로 절제술
+- [어지러운데 혹시 뇌종양일까요?](https://bigtreeent.kr/column/dizziness-brain-tumor.html): 어지럼만으로 뇌종양을 의심하기 어려운 이유, 함께 나타나면 MRI가 필요한 신호, 어지럼을 일으키는 종양
+- [파킨슨병과 어지럼: 기립성 저혈압, 걸음, 약](https://bigtreeent.kr/column/parkinson-dizziness.html): 파킨슨병 환자 셋 중 하나에게 있는 기립성 저혈압, 약 때문에 생기는 어지럼, 넘어짐 예방과 생활 관리
+- [목이 아프면서 어지럽다면: 경추성 어지럼, 정말 목 때문일까](https://bigtreeent.kr/column/cervicogenic-dizziness.html): 목 감각과 균형의 관계, 경추성 어지럼이 다른 원인을 먼저 확인해야 하는 진단인 이유, 목 혈관 손상 경고 신호, 물리치료
+- [어지럼과 불안, 공황: 무엇이 먼저일까요](https://bigtreeent.kr/column/dizziness-anxiety-panic.html): 공황 발작의 어지럼, 어지럼을 겪은 뒤 생기는 불안, 둘이 서로를 키우는 악순환, 함께 치료하는 방법
 
 ### 이명 · 난청 (진료 안내: https://bigtreeent.kr/hearing/)
 - [평소 있던 이명 소리가 달라졌어요, 괜찮을까요?](https://bigtreeent.kr/column/tinnitus-sound-changed.html): 음색 변화, 한쪽만 커짐, 맥박 같은 소리, 청력 저하까지 확인할 신호
