@@ -1,0 +1,29 @@
+{
+ "dizziness": [
+  ["dz-start", "어지럼 이해와 첫 진료", ["dizziness-types","dizziness-not-always-bppv","which-department-dizziness","vng-test","dizziness-stroke","dizziness-brain-tumor"]],
+  ["dz-bppv", "이석증", ["bppv-meniere-treatment","bppv-after-treatment","bppv-residual-dizziness","bppv-medication","bppv-recurrence","post-traumatic-dizziness"]],
+  ["dz-ear", "전정신경염·메니에르병 등 귀 질환", ["vestibular-neuritis","meniere-disease","meniere-surgery","vestibular-paroxysmia","superior-canal-dehiscence"]],
+  ["dz-chronic", "편두통·오래가는 어지럼", ["vestibular-migraine","chronic-daily-headache","pppd","dizziness-slow-recovery","dizziness-anxiety-panic","motion-sickness-mdds","cervicogenic-dizziness"]],
+  ["dz-body", "혈압·몸 상태·나이별 어지럼", ["orthostatic-hypotension","dizziness-heart-blood","dizziness-vomiting","parkinson-dizziness","child-teen-dizziness","women-dizziness","dizziness-falls-elderly"]],
+  ["dz-care", "치료와 생활 관리", ["vestibular-rehab-home","dizziness-medication","dizziness-supplements","dizziness-diet","sleep-dizziness"]]
+ ],
+ "hearing": [
+  ["tn-basic", "이명·소리 과민: 원인과 검사", ["tinnitus-why","tinnitus-when-imaging","tinnitus-test-results","tinnitus-visit-prep","tinnitus-sound-changed","tinnitus-or-hallucination","tinnitus-clicking","tinnitus-somatic","tinnitus-children","tinnitus-after-shooting","tinnitus-anemia","hyperacusis","misophonia"]],
+  ["tn-care", "이명 치료와 관리", ["tinnitus-tms","tinnitus-medication","tinnitus-cbt","tinnitus-hearing-aid","tinnitus-sound-therapy","tinnitus-dos-donts","tinnitus-mindfulness","tinnitus-flare","tinnitus-anxiety-depression","tinnitus-dementia"]],
+  ["hl-sudden", "갑자기 생긴 난청·한쪽 난청", ["sudden-hearing-loss","intratympanic-steroid","ear-fullness-low-tone","vestibular-schwannoma","single-sided-deafness"]],
+  ["hl-chronic", "난청과 보청기·인공와우", ["age-related-hearing-loss","hearing-loss-dementia","hearing-aid-adaptation","hearing-speech-understanding","cochlear-implant","conductive-hearing-loss-surgery","earphone-hearing-loss","noise-induced-hearing-loss-compensation","recorded-voice"]],
+  ["hl-test", "청력검사·청각장애 등록", ["audiogram-reading","abr","hearing-disability-registration","hearing-disability-test","child-hearing-test"]],
+  ["ear-disease", "중이염·외이도·이관 등 귀 질환", ["otitis-media","eardrum-perforation","cholesteatoma","otitis-externa-earphones","water-insect-in-ear","earwax","ear-bleeding","ear-pain-referred","eustachian-tube","eustachian-balloon","airplane-ear","bells-palsy"]]
+ ],
+ "sleep": [
+  ["sl-apnea", "코골이·수면무호흡 알아보기", ["psg-do-i-need","psg-report-reading","snoring-hypertension","thin-sleep-apnea","child-snoring","primary-snoring","drowsy-driving-sleep-apnea","nocturia-sleep-apnea","mouth-breathing-sleep","rhinitis-sleep","alcohol-sleep-apnea"]],
+  ["sl-treat", "수면무호흡 치료: 양압기·구강장치·수술", ["psg-cpap-titration","cpap-adaptation","cpap-90day-compliance","cpap-residual-ahi","cpap-lifelong","snoring-treatment-options","nasal-strip-mouth-tape-vs-cpap","oral-appliance-sleep-apnea","positional-sleep-apnea","weight-loss-sleep-apnea","snoring-surgery"]],
+  ["sl-insomnia", "불면증", ["insomnia-self-check","insomnia-cbti","sleep-restriction","racing-mind-bedtime","stress-insomnia","early-morning-awakening","sleeping-pill-taper","otc-sleep-aid-melatonin","sleep-myths"]],
+  ["sl-habit", "잠 습관·생활 리듬", ["sleep-light-caffeine-alcohol","bedroom-environment","weekend-catchup-nap","shift-work-sleep","delayed-sleep-phase","sleep-aging","child-sleep-hours","sleep-deprivation-health","sleep-sounds-white-noise","sleep-tracker-accuracy"]],
+  ["sl-other", "낮 졸음·잠자는 동안 생기는 증상", ["unrefreshing-sleep","daytime-sleepiness","nightmares","sleep-paralysis","dream-enactment-rbd","sleepwalking","restless-legs","bruxism","night-sweats","night-cough"]]
+ ],
+ "nose-throat": [
+  ["nt-nose", "비염·축농증·감기", ["nasal-steroid-spray","house-dust-mite-slit","histamine-immunoglobulin","rhinitis-school","sinusitis","cold-antibiotics-endoscopy","recurrent-respiratory-infection","pertussis-vaccine-grandparents"]],
+  ["nt-throat", "목·목소리·기침", ["lpr","laryngoscopy","laryngitis-fine-dust","voice-normal-larynx","child-chronic-cough"]]
+ ]
+}

@@ -397,3 +397,10 @@ footer .fnote a{color:inherit;text-decoration:underline}
 .ask-note{font-size:13px;color:var(--muted)}
 .ask-row .btn{border:0;cursor:pointer;font:inherit;font-weight:600}
 .ask-done{margin-top:16px!important;padding:14px 16px;border-radius:12px;background:#F3EEE8;color:var(--bark-deep)!important;font-weight:600}
+.sub-jump{margin:4px 0 4px;gap:6px}
+.sub-jump .chip{font-size:13px;padding:4px 12px;text-decoration:none;color:var(--ink);background:var(--paper)}
+.sub-jump .chip small{color:var(--muted);font-weight:500;margin-left:2px}
+.sub-jump .chip:hover{border-color:var(--bark)}
+.col-sub{margin-top:32px;scroll-margin-top:90px}
+.col-sub h3{font-size:19px;margin:0 0 14px;color:var(--bark-deep)}
+.col-sub h3 small{color:var(--muted);font-weight:500;font-size:14px;margin-left:6px}
