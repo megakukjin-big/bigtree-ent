@@ -200,6 +200,9 @@
 - [수면무호흡, 방치하면 몸에 생기는 일](https://bigtreeent.kr/column/sleep-apnea-complications.html): 고혈압·심방세동·뇌졸중, 당뇨, 기억력·치매, 우울, 역류, 아침 두통까지 수면무호흡과 관련된 병과 치료로 달라지는 것
 - [숨길은 열려 있는데 숨을 안 쉰다면: 중추성 수면무호흡](https://bigtreeent.kr/column/central-sleep-apnea.html): 폐쇄성과 다른 점, 심부전·뇌졸중·진통제·고지대 등 원인, 양압기 치료 중 새로 나타나는 경우와 치료
 - [양압기 관리와 여행: 세척, 소모품 교체, 비행기·캠핑까지](https://bigtreeent.kr/column/cpap-care-travel.html): 마스크·튜브·물통 세척 주기, 소모품 교체 시기, 비행기 기내 반입과 해외 전압, 정전·캠핑 때 쓰는 법
+- [수면 일기, 이렇게 쓰세요: 2주 기록으로 내 잠 바로 보기](https://bigtreeent.kr/column/sleep-diary.html): 무엇을 언제 적는지, 수면 효율 계산법, 기록에서 보이는 불면의 패턴, 기록할 때 주의할 점
+- [여성의 잠은 호르몬 따라 달라집니다: 생리 전후, 임신, 갱년기](https://bigtreeent.kr/column/women-sleep.html): 생리 전 불면, 임신 중 코골이·다리 불편감, 갱년기 열감과 불면, 폐경 뒤 늘어나는 수면무호흡까지 시기별 원인과 관리
+- [잠 못 드는 밤과 우울: 불면증과 우울·불안은 서로를 키웁니다](https://bigtreeent.kr/column/insomnia-depression.html): 불면이 우울의 위험을 높이는 이유, 우울할 때 잠이 변하는 방식, 불면 치료가 기분에 주는 효과, 도움을 청해야 할 때
 
 ### 코 · 목 (진료 안내: https://bigtreeent.kr/nose-throat/)
 - [알레르기 비염, 아이 공부에도 영향을 줄까요?](https://bigtreeent.kr/column/rhinitis-school.html): MASK-air 국제 연구로 본 비염과 학업, 아이 비염 신호와 면역치료
