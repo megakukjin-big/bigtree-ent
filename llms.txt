@@ -140,6 +140,10 @@
 - [한쪽 귀가 거의 안 들린다면: 편측성 난청의 불편과 도움 방법](https://bigtreeent.kr/column/single-sided-deafness.html): 한쪽 귀로 사는 어려움(방향, 소음 속 대화), 자리 배치 요령, 크로스 보청기·골전도 기기·인공와우
 - [이어폰, 얼마나 크게 얼마나 오래 들어도 될까요?](https://bigtreeent.kr/column/earphone-hearing-loss.html): 10억 명이 위험하다는 세계보건기구 경고, 소리 크기와 노출 시간의 관계, 60/60 원칙, 노이즈캔슬링 활용
 - [녹음한 내 목소리는 왜 이상하게 들릴까요?](https://bigtreeent.kr/column/recorded-voice.html): 뼈를 통해 듣는 내 목소리, 녹음에서 사라지는 저음, 내 목소리가 울려 들리는 병적인 경우
+- [심장 뛰는 소리가 귀에서 들린다면: 박동성 이명](https://bigtreeent.kr/column/pulsatile-tinnitus.html): 맥박에 맞춰 쿵쿵·쉭쉭 들리는 이명의 원인(정맥·동맥·종양·빈혈), 목을 누르면 멈추는 이명, 필요한 검사와 치료
+- [이명 새 치료법, 어디까지 왔나: 신경조절 치료와 디지털 치료](https://bigtreeent.kr/column/tinnitus-new-treatments.html): 소리와 혀 전기 자극을 함께 쓰는 이중 자극 기기, 경두개 자기·전류 자극, 앱 기반 인지행동치료의 근거와 한계
+- ["이명에 신경 쓰지 마세요"가 잘 안 되는 이유: 백곰 효과](https://bigtreeent.kr/column/tinnitus-white-bear.html): 생각을 억누를수록 더 떠오르는 역설, 이명을 확인하는 습관, 밀어내기 대신 할 수 있는 것
+- [이명은 완치될까요? 완치와 치료의 차이](https://bigtreeent.kr/column/tinnitus-cure-or-control.html): 원인을 없애면 사라지는 이명, 시간이 지나며 줄어드는 이명, 조절이 목표인 만성 이명과 현실적인 치료 목표
 
 ### 코골이 · 수면 (진료 안내: https://bigtreeent.kr/sleep/)
 - [누워도 한 시간 넘게 잠이 안 온다면](https://bigtreeent.kr/column/insomnia-cbti.html): 수면제와 다른 접근, 불면증 인지행동치료(CBT-I)와 디지털 치료
