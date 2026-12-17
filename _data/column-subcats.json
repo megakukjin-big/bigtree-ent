@@ -150,7 +150,10 @@
     "conductive-hearing-loss-surgery",
     "earphone-hearing-loss",
     "noise-induced-hearing-loss-compensation",
-    "recorded-voice"
+    "recorded-voice",
+    "hearing-aid-choosing",
+    "sound-amplifier-vs-hearing-aid",
+    "hearing-aid-care"
    ]
   ],
   [
@@ -161,7 +164,8 @@
     "abr",
     "hearing-disability-registration",
     "hearing-disability-test",
-    "child-hearing-test"
+    "child-hearing-test",
+    "hearing-aid-support"
    ]
   ],
   [

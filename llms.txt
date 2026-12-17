@@ -146,6 +146,10 @@
 - [이명 새 치료법, 어디까지 왔나: 신경조절 치료와 디지털 치료](https://bigtreeent.kr/column/tinnitus-new-treatments.html): 소리와 혀 전기 자극을 함께 쓰는 이중 자극 기기, 경두개 자기·전류 자극, 앱 기반 인지행동치료의 근거와 한계
 - ["이명에 신경 쓰지 마세요"가 잘 안 되는 이유: 백곰 효과](https://bigtreeent.kr/column/tinnitus-white-bear.html): 생각을 억누를수록 더 떠오르는 역설, 이명을 확인하는 습관, 밀어내기 대신 할 수 있는 것
 - [이명은 완치될까요? 완치와 치료의 차이](https://bigtreeent.kr/column/tinnitus-cure-or-control.html): 원인을 없애면 사라지는 이명, 시간이 지나며 줄어드는 이명, 조절이 목표인 만성 이명과 현실적인 치료 목표
+- [보청기, 어떤 걸 골라야 할까요? 종류, 한쪽·양쪽, 가격의 진실](https://bigtreeent.kr/column/hearing-aid-choosing.html): 귀걸이형·귓속형·오픈형의 차이, 양쪽 착용이 유리한 이유, 비싼 보청기가 꼭 좋은지, 구입 전 이비인후과 진료가 먼저인 이유
+- [인터넷 소리증폭기, 보청기 대신 써도 될까요?](https://bigtreeent.kr/column/sound-amplifier-vs-hearing-aid.html): 의료기기인 보청기와 공산품인 소리증폭기의 차이, 증폭기가 맞는 사람과 위험한 경우, 보청기에 대한 흔한 오해
+- [보청기 오래 쓰는 관리법: 습기, 귀지, 배터리, 물에 빠졌을 때](https://bigtreeent.kr/column/hearing-aid-care.html): 매일 닦기와 건조, 귀지 필터 교체, 배터리·충전식 관리, 물에 젖었을 때 하지 말아야 할 것, 정기 점검 주기
+- [보청기 건강보험 지원, 얼마를 어떻게 받나요?](https://bigtreeent.kr/column/hearing-aid-support.html): 청각장애 등록이 먼저, 기준액과 본인부담, 5년마다 한 번, 처방부터 검수·적합관리까지 순서, 아동 지원
 
 ### 코골이 · 수면 (진료 안내: https://bigtreeent.kr/sleep/)
 - [누워도 한 시간 넘게 잠이 안 온다면](https://bigtreeent.kr/column/insomnia-cbti.html): 수면제와 다른 접근, 불면증 인지행동치료(CBT-I)와 디지털 치료
