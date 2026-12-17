@@ -84,6 +84,8 @@
 - [먹는 약 때문에 어지러울 수 있습니다: 어지럼을 일으키는 약](https://bigtreeent.kr/column/drug-induced-dizziness.html): 혈압약, 수면제·신경안정제, 항경련제, 항히스타민제, 진통제 등 어지럼을 흔히 일으키는 약의 계열과 확인하는 방법
 - [어지럼 검사, 무엇을 왜 하나요? 안진검사부터 평형검사까지](https://bigtreeent.kr/column/dizziness-tests.html): 비디오 안진검사, 온도 안진 검사, 비디오 두부충동검사, 전정유발근전위, 자세 평형검사, 청력검사와 MRI가 각각 무엇을 보는지
 - [갑자기 어지러울 때, 집이나 회사에서 이렇게 하세요](https://bigtreeent.kr/column/dizziness-first-aid.html): 넘어지지 않게 자리 잡기, 증상 기록, 119를 불러야 하는 신호, 하지 말아야 할 것, 다음 날 진료 준비
+- [검사는 다 정상인데 계속 어지럽고 귀가 울린다면: '자율신경실조증'과 기능성 증상](https://bigtreeent.kr/column/functional-symptoms.html): 구조는 멀쩡한데 기능이 예민해진 상태, 이비인후과에서 흔한 기능성 증상, 꼭 확인해야 할 것과 회복을 돕는 방법
+- [일어서면 심장이 빨리 뛰고 어지럽다면: 기립성 빈맥 증후군](https://bigtreeent.kr/column/pots.html): 혈압은 그대로인데 맥박만 치솟는 상태, 젊은 여성과 감염 뒤에 흔한 이유, 진단 기준과 물·소금·압박스타킹·운동 관리
 
 ### 이명 · 난청 (진료 안내: https://bigtreeent.kr/hearing/)
 - [평소 있던 이명 소리가 달라졌어요, 괜찮을까요?](https://bigtreeent.kr/column/tinnitus-sound-changed.html): 음색 변화, 한쪽만 커짐, 맥박 같은 소리, 청력 저하까지 확인할 신호
@@ -249,3 +251,4 @@
 - [코피가 자주 난다면: 멈추는 법과 반복되는 이유](https://bigtreeent.kr/column/nosebleed.html): 고개를 젖히지 말고 앞으로 숙여 콧볼을 10~15분 누르기, 건조한 코와 반복 코피, 혈액 묽게 하는 약, 진료가 필요한 코피
 - [냄새를 못 맡게 됐다면: 후각 저하의 원인과 후각 훈련](https://bigtreeent.kr/column/smell-loss-training.html): 감기·코로나 뒤 후각 저하, 축농증·코물혹, 나이와 후각, 근거가 확인된 후각 훈련 방법과 진료가 필요한 경우
 - [코가 한쪽만 계속 막힌다면: 비중격만곡증과 비주기](https://bigtreeent.kr/column/deviated-septum.html): 누구나 있는 정상적인 비주기와 구별하기, 비중격이 휘면 생기는 증상, 약으로 안 될 때 수술을 고려하는 경우
+- [혀와 입안이 타는 듯 화끈거리는데 겉으로는 멀쩡하다면: 구강작열감증후군](https://bigtreeent.kr/column/burning-mouth.html): 갱년기 여성에게 흔한 이유, 먼저 확인할 원인(건조, 곰팡이, 빈혈·비타민, 당뇨, 틀니, 약), 증상을 줄이는 방법

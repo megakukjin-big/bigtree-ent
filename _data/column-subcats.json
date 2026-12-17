@@ -50,7 +50,8 @@
     "dizziness-slow-recovery",
     "dizziness-anxiety-panic",
     "motion-sickness-mdds",
-    "cervicogenic-dizziness"
+    "cervicogenic-dizziness",
+    "functional-symptoms"
    ]
   ],
   [
@@ -64,7 +65,8 @@
     "child-teen-dizziness",
     "women-dizziness",
     "dizziness-falls-elderly",
-    "drug-induced-dizziness"
+    "drug-induced-dizziness",
+    "pots"
    ]
   ],
   [
@@ -307,7 +309,8 @@
     "voice-normal-larynx",
     "child-chronic-cough",
     "neck-mass",
-    "oral-mucosal-lesion"
+    "oral-mucosal-lesion",
+    "burning-mouth"
    ]
   ]
  ],
