@@ -197,6 +197,9 @@
 - [옆으로 자면 코골이가 줄어들까요? 자세성 수면무호흡](https://bigtreeent.kr/column/positional-sleep-apnea.html): 바로 누우면 심해지는 수면무호흡, 수면다원검사로 확인하는 자세 차이, 자세 치료 기기와 한계
 - [코골이·수면무호흡 구강장치(하악전방장치), 누구에게 맞을까요?](https://bigtreeent.kr/column/oral-appliance-sleep-apnea.html): 아래턱을 앞으로 당겨 숨길을 넓히는 원리, 미국수면학회 권고, 양압기와 비교, 부작용과 치과 정기 점검
 - [수면무호흡은 없는데 코만 곤다면: 단순 코골이 관리](https://bigtreeent.kr/column/primary-snoring.html): 검사에서 무호흡이 없다는 의미, 그래도 관리가 필요한 이유, 원인별 방법과 다시 검사가 필요한 때
+- [수면무호흡, 방치하면 몸에 생기는 일](https://bigtreeent.kr/column/sleep-apnea-complications.html): 고혈압·심방세동·뇌졸중, 당뇨, 기억력·치매, 우울, 역류, 아침 두통까지 수면무호흡과 관련된 병과 치료로 달라지는 것
+- [숨길은 열려 있는데 숨을 안 쉰다면: 중추성 수면무호흡](https://bigtreeent.kr/column/central-sleep-apnea.html): 폐쇄성과 다른 점, 심부전·뇌졸중·진통제·고지대 등 원인, 양압기 치료 중 새로 나타나는 경우와 치료
+- [양압기 관리와 여행: 세척, 소모품 교체, 비행기·캠핑까지](https://bigtreeent.kr/column/cpap-care-travel.html): 마스크·튜브·물통 세척 주기, 소모품 교체 시기, 비행기 기내 반입과 해외 전압, 정전·캠핑 때 쓰는 법
 
 ### 코 · 목 (진료 안내: https://bigtreeent.kr/nose-throat/)
 - [알레르기 비염, 아이 공부에도 영향을 줄까요?](https://bigtreeent.kr/column/rhinitis-school.html): MASK-air 국제 연구로 본 비염과 학업, 아이 비염 신호와 면역치료

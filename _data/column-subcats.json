@@ -202,7 +202,9 @@
     "nocturia-sleep-apnea",
     "mouth-breathing-sleep",
     "rhinitis-sleep",
-    "alcohol-sleep-apnea"
+    "alcohol-sleep-apnea",
+    "sleep-apnea-complications",
+    "central-sleep-apnea"
    ]
   ],
   [
@@ -219,7 +221,8 @@
     "oral-appliance-sleep-apnea",
     "positional-sleep-apnea",
     "weight-loss-sleep-apnea",
-    "snoring-surgery"
+    "snoring-surgery",
+    "cpap-care-travel"
    ]
   ],
   [
