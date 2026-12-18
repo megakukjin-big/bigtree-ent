@@ -25,6 +25,16 @@
       "source": "/column/histobulin.html",
       "destination": "/column/histamine-immunoglobulin.html",
       "permanent": true
+    },
+    {
+      "source": "/eardrops",
+      "destination": "https://youtu.be/UUsNT0BH4vw",
+      "permanent": false
+    },
+    {
+      "source": "/eardrops/",
+      "destination": "https://youtu.be/UUsNT0BH4vw",
+      "permanent": false
     }
   ]
 }
